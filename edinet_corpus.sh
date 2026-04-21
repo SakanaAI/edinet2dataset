@@ -5,9 +5,9 @@ doc_types=(
     # "annual" 
     "quarterly" 
     # "semiannual" 
-    # "annual_ammended" 
-    # "quarterly_ammended" 
-    # "semiannual_ammended"
+    # "annual_amended" 
+    # "quarterly_amended" 
+    # "semiannual_amended"
 )
 for year in {2019..2019}
 do 
